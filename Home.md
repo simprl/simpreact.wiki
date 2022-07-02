@@ -2,7 +2,7 @@
 
 React app divided into modules.
 
-Each module can have next layers. 
+Each module may have next layers. 
 
 (Layers ordered from low level to high level. High levels can use low levels, but low levels nothing know about high levels.)
 
