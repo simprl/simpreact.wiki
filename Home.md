@@ -1,3 +1,5 @@
+# Simpreact. Architecture of the ReactJS Application
+
 React app divided into modules.
 
 Each module can have next layers. 
